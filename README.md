@@ -30,26 +30,32 @@ A full-stack MERN application for managing employee records and generating month
 # 🚀 Tech Stack
 
 ## 🎨 Frontend
-- React
+
+- React 19
 - Vite
+- Tailwind CSS 4
 - TanStack Query (React Query)
 - React Router DOM
 - Axios
-- Tailwind CSS
 - React Hot Toast
-- html2canvas
+- html-to-image
 - jsPDF
 
 ## ⚙️ Backend
+
 - Node.js
 - Express.js
 - MongoDB
 - Mongoose
 - JWT Authentication
 - bcryptjs
-- dotenv
 - CORS
+- dotenv
 
+## 🛠️ Development Tools
+
+- ESLint
+- Nodemon
 
 # 🔐 Environment Variables
 
