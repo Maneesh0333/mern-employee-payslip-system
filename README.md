@@ -172,6 +172,7 @@ Gross Salary − Leave Deduction − PF − ESI
 ## 📊Dashboard
 <img width="1365" height="628" alt="Screenshot 2026-07-06 214901" src="https://github.com/user-attachments/assets/43287662-0cea-40da-8346-279d7b72cdc8" />
 
+
 ## 👨‍💼 Employee Management
 <img width="1365" height="629" alt="Screenshot 2026-07-06 220825" src="https://github.com/user-attachments/assets/143e8e71-8e55-4729-8dba-f351f305d07d" />
 
@@ -179,6 +180,6 @@ Gross Salary − Leave Deduction − PF − ESI
 <img width="1349" height="631" alt="Screenshot 2026-07-06 220902" src="https://github.com/user-attachments/assets/9edf37d8-04dd-431f-bded-5dcc4def6e8c" />
 
 
-
 # 🎥 Demo
+https://github.com/user-attachments/assets/fb7204c8-452c-4e60-83ac-c7bfefa1f5b2
 
